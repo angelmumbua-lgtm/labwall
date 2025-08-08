@@ -1,0 +1,26 @@
+.b{
+    color:blue;
+}
+.g{
+    color:green;
+}
+.o{
+    color:orange;
+}
+.p{
+    color:purple;
+}
+.r{
+    color:red;
+}
+.c{
+    width:55px;
+    border-color: green;
+}
+.a{
+    color:aliceblue
+}
+.back{
+    background-color: black;
+    text-align: center;
+}
